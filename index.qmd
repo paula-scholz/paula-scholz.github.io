@@ -35,7 +35,9 @@ resources:
 
       <p>My research focuses on topics in organizational, gender and behavioral economics. In particular, I am interested in inequalities in labor markets and organizations. To study these aspects, I conduct field experiments in organizations as well as laboratory experiments.</p>
       
-      <p>In November 2026, I am visiting the <a target="_blank" href="https://www.gu.se/en/economics">Department of Economics</a> at the University of Gothenburg, hosted by <a target="_blank" href="https://sites.google.com/site/josephvecci/home">Joe Vecci</a>. I  previously visited the department from September to November 2025. In December 2026, I will visit <a target="_blank" href="https://www.econ.lmu.de/en/index.html">Ludwig-Maximilians-Universität München</a>, hosted by <a target="_blank" href="https://sites.google.com/view/florianenglmaier">Florian Englmaier</a>. </p>
+
+      
+      <p>In December 2026, I am visiting <a target="_blank" href="LINK">Ludwig-Maximilians-Universität München</a>, hosted by <a target="_blank" href="LINK">Florian Englmaier</a>. I have previously visited the <a target="_blank" href="https://www.gu.se/en/economics">Department of Economics</a> at the University of Gothenburg (September–November 2025 and November 2026), hosted by <a target="_blank" href="https://sites.google.com/site/josephvecci/home">Joe Vecci</a>.</p>
 
       <p class="fields">Fields: Organizational Economics, Gender Economics, Behavioral Economics</p>
     </div>
